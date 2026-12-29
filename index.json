@@ -3,7 +3,7 @@
   "name": "HapLane Registry",
   "description": "鸿蒙开发者的开源应用仓——只收三类:自有产物 / 开源可再分发 / 开发者投稿自有作品。haplane CLI 可搜可装。",
   "homepage": "https://gitee.com/LeonTing1010/haplane-registry",
-  "updated": "2026-07-25",
+  "updated": "2026-12-29",
   "apps": [
     {
       "id": "linysbrowser",
@@ -612,6 +612,35 @@
       "hap": "https://github.com/lxdklp/MCB_OHOS/releases/download/v1.2.0/entry-default-unsigned.hap",
       "sha256": "0869917e08a45602553fbf31e8c140d3e9dc23bc50324e204cad8b2ff2fc4828",
       "sizeBytes": 57459420
+    },
+    {
+      "id": "flclash-harmonyos",
+      "name": "FlClash 鸿蒙版（se-planet）",
+      "packageName": "cn.seplanet.flclash",
+      "version": "0.9.6.8",
+      "developer": "se-planet",
+      "license": "GPL-3.0",
+      "source": "https://github.com/se-planet/FlClash-HarmonyOS",
+      "description": "基于 Concord 的独立开源代理客户端，支持按应用分流、订阅变更预览与回退。适用于 HarmonyOS 7 ARM64，未签名 HAP 需自行签名，不提供节点或订阅。",
+      "deviceTypes": [
+        "phone",
+        "tablet"
+      ],
+      "signed": false,
+      "upstreamRelease": "https://github.com/se-planet/FlClash-HarmonyOS/releases/tag/v0.9.6.8",
+      "hap": "https://github.com/se-planet/FlClash-HarmonyOS/releases/download/v0.9.6.8/FlClash-HarmonyOS-0.9.6.8-arm64-unsigned.hap",
+      "sha256": "9d7c4d716e6037c3c003a135557d479e79166077c1ffc4748df969201f5fe029",
+      "sizeBytes": 59911584,
+      "keywords": [
+        "FlClash",
+        "鸿蒙",
+        "Concord",
+        "代理",
+        "VPN",
+        "应用分流",
+        "WebDAV"
+      ],
+      "category": "工具"
     }
   ],
   "policy": "本仓只索引,不托管/不转存任何 HAP。hap 字段为上游权利人官方发布位直链(可为 null→仅索引,去 upstreamRelease 自取)。"
